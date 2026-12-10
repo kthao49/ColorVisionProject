@@ -1,0 +1,129 @@
+
+===== COLOR ACCESSIBILITY REPORT =====
+
+Vision Mode: Tritanopia
+
+Problem:
+Tritanopia is a type of color vision deficiency that makes it difficult to distinguish blue and yellow colors. People with tritanopia may confuse blue with green and have difficulty recognizing certain lighter colors.
+
+Why It Matters:
+People with tritanopia may have difficulty reading color-coded information when blue and yellow are used together. This can make it harder to identify categories, follow instructions, and recognize important details.
+
+Suggested Improvement:
+Avoid relying only on blue and yellow to communicate information. Choose alternative colors with different brightness levels and use clear visual indicators to make information easier to understand.
+
+===== COLOR ACCESSIBILITY REPORT =====
+
+Vision Mode: Regular Vision
+
+===== COLOR DETAILS =====
+Red Value: 2
+Green Value: 4
+
+Problem:
+Red and green colors can be difficult to distinguish when they have similar brightness levels. They may blend together visually, even for people with regular vision.
+
+Why It Matters:
+Using red and green together can make information harder to understand in charts, graphs, and applications. People may have trouble recognizing important details.
+
+Suggested Improvement:
+Choose a brighter green and a darker red to create a stronger brightness difference. Use clear visual indicators to make information easier to recognize.
+
+===== COLOR ACCESSIBILITY REPORT =====
+
+Vision Mode: Protanopia
+
+===== COLOR DETAILS =====
+Red Value: 20
+Green Value: 100
+
+===== BRIGHTNESS ANALYSIS =====
+Brightness: 64.68
+Brightness Percentage: 28.6283%
+
+===== COLOR DIFFERENCE WARNING =====
+Difference: 80
+These color values have a larger numerical difference.
+
+Problem:
+Protanopia is a type of red-green color vision deficiency. Red may appear darker and can be difficult to distinguish from certain green and brown colors.
+
+Why It Matters:
+Using only red and green can make important information difficult to understand in charts and applications.
+
+Suggested Improvement:
+Avoid relying only on red and green. Use alternative colors with different brightness levels, labels, and symbols.
+
+===== REPORT SUMMARY =====
+Vision Mode Analyzed: Protanopia
+Red Value: 20
+Green Value: 100
+Brightness Percentage: 28.6283%
+Main Recommendation: Avoid relying only on red and green. Use alternative colors with different brightness levels, labels, and symbols.
+Remember: Use labels, symbols, and different brightness levels to improve accessibility.
+
+===== COLOR ACCESSIBILITY REPORT =====
+
+Vision Mode: Regular Vision
+
+===== COLOR DETAILS =====
+Red Value: 200
+Green Value: 100
+
+===== BRIGHTNESS ANALYSIS =====
+Brightness: 118.5
+Brightness Percentage: 52.4499%
+
+===== COLOR DIFFERENCE WARNING =====
+Difference: 100
+These color values have a larger numerical difference.
+
+Problem:
+Red and green colors can be difficult to distinguish when they have similar brightness levels.
+
+Why It Matters:
+Using red and green together can make information harder to understand in charts, graphs, and applications.
+
+Suggested Improvement:
+Choose colors with different brightness levels. Use labels, symbols, and patterns to make information easier to recognize.
+
+===== REPORT SUMMARY =====
+Vision Mode Analyzed: Regular Vision
+Red Value: 200
+Green Value: 100
+Brightness Percentage: 52.4499%
+Main Recommendation: Choose colors with different brightness levels. Use labels, symbols, and patterns to make information easier to recognize.
+Remember: Use labels, symbols, and different brightness levels to improve accessibility.
+
+===== COLOR ACCESSIBILITY REPORT =====
+
+Vision Mode: Regular Vision
+
+===== COLOR DETAILS =====
+Red Value: 200
+Green Value: 100
+
+===== BRIGHTNESS ANALYSIS =====
+Brightness: 118.5
+Brightness Percentage: 52.4499%
+
+===== COLOR DIFFERENCE WARNING =====
+Difference: 100
+These color values have a larger numerical difference.
+
+Problem:
+Red and green colors can be difficult to distinguish when they have similar brightness levels.
+
+Why It Matters:
+Using red and green together can make information harder to understand in charts, graphs, and applications.
+
+Suggested Improvement:
+Choose colors with different brightness levels. Use labels, symbols, and patterns to make information easier to recognize.
+
+===== REPORT SUMMARY =====
+Vision Mode Analyzed: Regular Vision
+Red Value: 200
+Green Value: 100
+Brightness Percentage: 52.4499%
+Main Recommendation: Choose colors with different brightness levels. Use labels, symbols, and patterns to make information easier to recognize.
+Remember: Use labels, symbols, and different brightness levels to improve accessibility.
